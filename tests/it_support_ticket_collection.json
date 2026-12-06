@@ -1,0 +1,50 @@
+{
+  "info": {
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "name": "IT Support Ticket Classifier",
+    "schema": "https://schema.getpostman.com/schema/postman_collection.json",
+    "api": "https://api.it-support-classifier.local/v1",
+    "version": "1.0.0"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/health",
+          "host": ["localhost"],
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Classify Ticket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"My internet connection is not working\"}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/classify",
+          "host": ["localhost"],
+          "path": ["classify"]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8000"
+    }
+  ]
+}

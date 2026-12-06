@@ -1,0 +1,20 @@
+title,category
+"My internet connection is not working",Network Support
+"I have forgotten my account password",Account Support
+"I was charged twice for my subscription",Billing Support
+"The application keeps crashing",Software Support
+"My VPN connection is dropping frequently",Network Support
+"I can't log into the system",Account Support
+"The payment was not processed",Billing Support
+"The software freezes every few minutes",Software Support
+"I need help resetting my MFA token",Account Support
+"My printer is not responding to print jobs",Network Support
+"I was overcharged on my latest invoice",Billing Support
+"The mobile app won't open",Software Support
+"I cannot access the shared drive",Network Support
+"My password was rejected unexpectedly",Account Support
+"I need a refund for the annual plan",Billing Support
+"The database query is timing out",Software Support
+"I see an error message when starting the laptop",Network Support
+"I forgot my single sign-on password",Account Support
+"The subscription renewal failed",Billing Support
